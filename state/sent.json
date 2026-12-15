@@ -1,60 +1,5 @@
 [
  {
-  "date": "2026-12-01",
-  "title": "쿠팡, 외부 AI 에이전트 접근 제한…플랫폼 고객 접점 사수",
-  "link": "https://www.m-i.kr/news/articleView.html?idxno=2025122"
- },
- {
-  "date": "2026-12-01",
-  "title": "쿠팡, 'AI 비서' 접근 제한…외부 AI에 사전 승인 요구",
-  "link": "https://www.ngetnews.com/news/articleView.html?idxno=556383"
- },
- {
-  "date": "2026-12-01",
-  "title": "쿠팡, 내달 4일부터 외부 AI 접속 차단...사전 승인받아야",
-  "link": "https://www.newspim.com/news/view/20261130000839"
- },
- {
-  "date": "2026-12-01",
-  "title": "BPA, 부산항 신항 배후단지 스마트물류 전환사업 본격 착수",
-  "link": "https://www.klnews.co.kr/news/articleView.html?idxno=323808"
- },
- {
-  "date": "2026-12-01",
-  "title": "부산항만공사, 신항 배후단지 '스마트 물류시스템' 본격화",
-  "link": "https://www.kpinews.kr/newsView/1065620317324175"
- },
- {
-  "date": "2026-12-01",
-  "title": "부산항 신항 배후단지, 국내 첫 ‘스마트물류’ 시범사업 시동",
-  "link": "https://www.sedaily.com/article/20120962?ref=naver"
- },
- {
-  "date": "2026-12-01",
-  "title": "올해 수출액 57% 인천공항 거쳐 나갔다…중량은 0.3%",
-  "link": "https://www.imaeil.com/page/view/2026113014042570205"
- },
- {
-  "date": "2026-12-01",
-  "title": "수출 1조 달러 시대…관문 인천공항, 수출액 57% 담당",
-  "link": "https://news.ifm.kr/news/articleView.html?idxno=485935"
- },
- {
-  "date": "2026-12-01",
-  "title": "韓 수출액 절반 이상이 인천공항서 날았다…반도체 비중 74%",
-  "link": "https://www.etoday.co.kr/news/view/2654850"
- },
- {
-  "date": "2026-12-01",
-  "title": "틱톡샵 국내 출시 임박?…틱톡, 한국 이커머스 직군 대규모 채용 공고",
-  "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769412"
- },
- {
-  "date": "2026-12-01",
-  "title": "Sereact, MS Direct and Bestsecret begin live operations of dual-arm robots for fashion returns",
-  "link": "https://roboticsandautomationnews.com/2026/11/30/sereact-ms-direct-and-bestsecret-begin-live-operations-of-dual-arm-robots-for-fashion-returns/107844/"
- },
- {
   "date": "2026-12-02",
   "title": "네이버, 물류 투자 1조원...이커머스 2차 물류대전 막 올랐다",
   "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55374"
@@ -508,5 +453,55 @@
   "date": "2026-12-15",
   "title": "주문하면 입고·정산까지 자동…병원 물류가 달라진다",
   "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018773"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "[단독]네이버, 내년 5월 'N배송 2.0' 출격…쿠팡 로켓배송에 맞불",
+  "link": "https://www.etnews.com/20261215000081"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "배송 경쟁력 강화 승부수⋯네이버, 내년 5월 'N배송 2.0'으로 개편",
+  "link": "http://www.inews24.com/view/2037766"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "네이버, N배송 2.0으로 빠른배송 '전열 정비'",
+  "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315417"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "성장하는 자사몰 시장, 물류기업의 새로운 화주를 찾아라",
+  "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324030"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "파스토로보틱스, \"RaaS로 물류센터 자동화 투자 부담 낮춰\"",
+  "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324023"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "기획 / 2027 물류시장에서 '돈 되는 길'을 찾다",
+  "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324014"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "니어솔루션, 주문 묶음 최적화로 물류센터 숨은 비용 잡는다",
+  "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324020"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "쿠팡CFS 전·현직 대표, 오늘 '퇴직금 미지급' 혐의 1심 선고…실형 구형",
+  "link": "https://www.newsis.com/view/NISX20261215_0003910135"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "‘퇴직금 미지급 혐의’ 쿠팡CFS 전·현직 대표 오늘 1심 선고",
+  "link": "https://biz.chosun.com/topics/law_firm/2026/12/16/BNAA4P2JTFGDLCAKXAHTSNU4QA/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "'1억대 퇴직금 미지급' 쿠팡CFS 전·현직 대표 오늘 선고…기소 316일 만",
+  "link": "https://news.tf.co.kr/read/life/2401543.htm"
  }
 ]
